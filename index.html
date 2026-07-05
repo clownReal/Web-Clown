@@ -1,154 +1,314 @@
-<!DOCTYPE html><html lang="id">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ClxwnCraftt</title><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet"><style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
-body {
-    font-family: 'Orbitron', sans-serif;
-    background: radial-gradient(circle at top, #0f172a, #020617);
-    color: white;
-    overflow-x: hidden;
-}
+<title>ClxwnCraftt</title>
 
-/* ANIMATION BACKGROUND */
-body::before {
-    content: "";
-    position: fixed;
-    width: 200%;
-    height: 200%;
-    background: radial-gradient(#22c55e22 1px, transparent 1px);
-    background-size: 40px 40px;
-    animation: moveBg 20s linear infinite;
-    z-index: -1;
-}
+<link rel="stylesheet" href="style.css">
 
-@keyframes moveBg {
-    0% { transform: translate(0,0); }
-    100% { transform: translate(-100px,-100px); }
-}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-/* HEADER */
-header {
-    text-align: center;
-    padding: 80px 20px;
-    background: linear-gradient(#000000aa, #020617ee),
-    url('https://wallpapercave.com/wp/wp2757874.jpg');
-    background-size: cover;
-    background-position: center;
-}
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
-header h1 {
-    font-size: 60px;
-    color: #22c55e;
-    text-shadow: 0 0 20px #22c55e;
-    animation: glow 2s infinite alternate;
-}
+</head>
 
-@keyframes glow {
-    from { text-shadow: 0 0 10px #22c55e; }
-    to { text-shadow: 0 0 30px #22c55e; }
-}
+<body>
 
-header p {
-    margin-top: 10px;
-    opacity: 0.8;
-}
+<header>
 
-/* CONTAINER */
-.container {
-    padding: 30px;
-    max-width: 1000px;
-    margin: auto;
-}
+<div class="logo">
+ClxwnCraftt
+</div>
 
-/* CARD */
-.card {
-    background: #111827cc;
-    margin: 20px 0;
-    padding: 25px;
-    border-radius: 15px;
-    border: 1px solid #22c55e44;
-    backdrop-filter: blur(10px);
-    transition: 0.3s;
-}
+<nav>
 
-.card:hover {
-    transform: translateY(-5px) scale(1.01);
-    border-color: #22c55e;
-    box-shadow: 0 0 20px #22c55e44;
-}
+<a href="#home" class="active">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#favorites">FAVORITES</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
 
-.card h2 {
-    color: #22c55e;
-    margin-bottom: 10px;
-}
+</nav>
 
-/* BUTTON */
-.btn {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 12px 25px;
-    background: #22c55e;
-    color: black;
-    border-radius: 10px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s;
-}
+</header>
 
-.btn:hover {
-    background: #16a34a;
-    transform: scale(1.1);
-    box-shadow: 0 0 15px #22c55e;
-}
+<section class="hero" id="home">
 
-/* FOOTER */
-footer {
-    text-align: center;
-    padding: 30px;
-    background: #020617;
-    border-top: 1px solid #22c55e33;
-    margin-top: 40px;
-}
+<div class="overlay"></div>
 
-.small {
-    opacity: 0.6;
-    font-size: 12px;
-}
-</style></head><body><header>
-    <h1>ClxwnCraftt</h1>
-    <p>Server Minecraft • PvP • Survival • Build</p>
-</header><div class="container"><div class="card">
-    <h2>⚡ About Server</h2>
-    <p>ClxwnCraftt adalah server Minecraft dengan pengalaman hardcore PvP, survival seru, dan build bebas. Tempat dimana skill menentukan segalanya.</p>
+<div class="hero-left">
+
+<h1>ClxwnCraftt</h1>
+
+<h2>
+<i class="fa-solid fa-sword"></i>
+Minecraft Player
+<i class="fa-solid fa-sword"></i>
+</h2>
+
+<p>
+
+Just a player who loves Minecraft.<br>
+
+Building, PvP, Survival and creating aesthetic worlds.
+
+</p>
+
+<div class="badges">
+
+<div class="badge">
+Java Edition
+</div>
+
+<div class="badge">
+Survival
+</div>
+
+<div class="badge">
+Since 2019
+</div>
+
+</div>
+
+<a href="#about" class="btn">
+Explore
+</a>
+
+</div>
+
+<div class="hero-right">
+
+<img src="skin.png" alt="Skin">
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>ABOUT ME</h2>
+
+<div class="about-box">
+
+<div class="profile">
+
+<img src="skin.png">
+
+</div>
+
+<div class="about-text">
+
+<p>
+
+Hi! I'm <b>ClxwnCraftt</b>.
+
+A Minecraft player who enjoys Survival, Building and PvP.
+
+Minecraft isn't just a game, it's my passion.
+
+</p>
+
+<ul>
+
+<li>👤 Name : ClxwnCraftt</li>
+
+<li>🌍 Country : Indonesia</li>
+
+<li>🗣 Language : Indonesia / English</li>
+
+</ul>
+
+</div>
+
+<div class="playstyle">
+
+<h3>PLAY STYLE</h3>
+
+<div class="bar">
+<span>Building</span>
+<div><i style="width:95%"></i></div>
+</div>
+
+<div class="bar">
+<span>Survival</span>
+<div><i style="width:92%"></i></div>
+</div>
+
+<div class="bar">
+<span>PvP</span>
+<div><i style="width:84%"></i></div>
+</div>
+
+<div class="bar">
+<span>Exploring</span>
+<div><i style="width:90%"></i></div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="favorites" class="favorites">
+
+<h2>FAVORITE THINGS</h2>
+
+<div class="grid">
+
+<div class="card">
+
+<i class="fa-solid fa-tree"></i>
+
+<h3>Biomes</h3>
+
+<p>Cherry Grove<br>Forest<br>Mountains</p>
+
 </div>
 
 <div class="card">
-    <h2>🎮 Mode Game</h2>
-    <ul>
-        <li>⚔️ PvP Arena (Rank & Skill Based)</li>
-        <li>🌲 Survival (Economy & Clan)</li>
-        <li>🏗️ Creative Build (Free World)</li>
-    </ul>
+
+<i class="fa-solid fa-dragon"></i>
+
+<h3>Mobs</h3>
+
+<p>Enderman<br>Wolf<br>Iron Golem</p>
+
 </div>
 
 <div class="card">
-    <h2>🚀 Join Sekarang</h2>
-    <p>IP: <b>play.clxwncraftt.xyz</b></p>
-    <p>Status: <span style="color:#22c55e;">Online 🟢</span></p>
 
-    <a href="#" class="btn">JOIN SERVER</a>
-    <a href="#" class="btn">DISCORD</a>
+<i class="fa-solid fa-cube"></i>
+
+<h3>Blocks</h3>
+
+<p>Nether Brick<br>Deepslate<br>Stone</p>
+
 </div>
 
-</div><footer>
-    <p>© 2026 ClxwnCraftt</p>
-    <p class="small">clown "love" mey</p>
-</footer></body>
+<div class="card">
+
+<i class="fa-solid fa-sword"></i>
+
+<h3>Items</h3>
+
+<p>Netherite Sword<br>Totem<br>Elytra</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="achievement">
+
+<h2>ACHIEVEMENTS</h2>
+
+<div class="grid">
+
+<div class="card">
+
+🏠
+
+<h3>The Beginning</h3>
+
+<p>Started the journey.</p>
+
+</div>
+
+<div class="card">
+
+💎
+
+<h3>Diamond Hunter</h3>
+
+<p>Found many diamonds.</p>
+
+</div>
+
+<div class="card">
+
+🐉
+
+<h3>The End</h3>
+
+<p>Beat Ender Dragon.</p>
+
+</div>
+
+<div class="card">
+
+🔥
+
+<h3>Builder</h3>
+
+<p>Create aesthetic worlds.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery" class="gallery">
+
+<h2>GALLERY</h2>
+
+<div class="images">
+
+<img src="gallery1.jpg">
+
+<img src="gallery2.jpg">
+
+<img src="gallery3.jpg">
+
+<img src="gallery4.jpg">
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>CONTACT</h2>
+
+<div class="contact-box">
+
+<a href="#">
+<i class="fab fa-discord"></i>
+Discord
+</a>
+
+<a href="#">
+<i class="fab fa-youtube"></i>
+YouTube
+</a>
+
+<a href="#">
+<i class="fab fa-instagram"></i>
+Instagram
+</a>
+
+<a href="#">
+<i class="fa-solid fa-envelope"></i>
+Email
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 ClxwnCraftt
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
 </html>
