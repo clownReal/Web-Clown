@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClxwnCraftt</title><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet"><style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ANIMATION BACKGROUND */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(#22c55e22 1px, transparent 1px);
+    background-size: 40px 40px;
+    animation: moveBg 20s linear infinite;
+    z-index: -1;
+}
+
+@keyframes moveBg {
+    0% { transform: translate(0,0); }
+    100% { transform: translate(-100px,-100px); }
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(#000000aa, #020617ee),
+    url('https://wallpapercave.com/wp/wp2757874.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+header h1 {
+    font-size: 60px;
+    color: #22c55e;
+    text-shadow: 0 0 20px #22c55e;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #22c55e; }
+    to { text-shadow: 0 0 30px #22c55e; }
+}
+
+header p {
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* CONTAINER */
+.container {
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: #111827cc;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #22c55e44;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.01);
+    border-color: #22c55e;
+    box-shadow: 0 0 20px #22c55e44;
+}
+
+.card h2 {
+    color: #22c55e;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #22c55e;
+    color: black;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #16a34a;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #22c55e;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    border-top: 1px solid #22c55e33;
+    margin-top: 40px;
+}
+
+.small {
+    opacity: 0.6;
+    font-size: 12px;
+}
+</style></head><body><header>
+    <h1>ClxwnCraftt</h1>
+    <p>Server Minecraft • PvP • Survival • Build</p>
+</header><div class="container"><div class="card">
+    <h2>⚡ About Server</h2>
+    <p>ClxwnCraftt adalah server Minecraft dengan pengalaman hardcore PvP, survival seru, dan build bebas. Tempat dimana skill menentukan segalanya.</p>
+</div>
+
+<div class="card">
+    <h2>🎮 Mode Game</h2>
+    <ul>
+        <li>⚔️ PvP Arena (Rank & Skill Based)</li>
+        <li>🌲 Survival (Economy & Clan)</li>
+        <li>🏗️ Creative Build (Free World)</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>🚀 Join Sekarang</h2>
+    <p>IP: <b>play.clxwncraftt.xyz</b></p>
+    <p>Status: <span style="color:#22c55e;">Online 🟢</span></p>
+
+    <a href="#" class="btn">JOIN SERVER</a>
+    <a href="#" class="btn">DISCORD</a>
+</div>
+
+</div><footer>
+    <p>© 2026 ClxwnCraftt</p>
+    <p class="small">clown "love" mey</p>
+</footer></body>
+</html>
